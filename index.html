@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Task Manager - Sprint 3</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Task Manager</h1>
+
+    <div class="container">
+
+        <!-- LEFT SIDE - FORM -->
+        <form id="taskForm">
+
+            <input type="hidden" id="taskId">
+
+            <label>Task Name</label>
+            <input type="text" id="name" placeholder="Enter task name">
+
+            <label>Description</label>
+            <textarea id="description" rows="3" placeholder="Enter description"></textarea>
+
+            <label>Assigned To</label>
+            <input type="text" id="assignedTo" placeholder="Enter person name">
+
+            <label>Due Date</label>
+            <input type="date" id="dueDate">
+
+            <label>Status</label>
+            <select id="status">
+                <option value="">Select Status</option>
+                <option value="TODO">To Do</option>
+                <option value="IN_PROGRESS">In Progress</option>
+                <option value="DONE">Done</option>
+            </select>
+
+            <button type="submit" id="saveBtn">Save</button>
+
+            <!-- ERROR MESSAGE -->
+            <p id="error" class="error"></p>
+
+        </form>
+
+        <!-- RIGHT SIDE - TASK LIST -->
+        <div id="taskList"></div>
+
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
